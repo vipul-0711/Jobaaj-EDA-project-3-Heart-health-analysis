@@ -1,12 +1,12 @@
-# ❤️ Heart Health Analysis Dashboard
+#  Heart Health Analysis Dashboard
 
-## 📌 Overview
+##  Overview
 
 The Heart Health Analysis Dashboard is a Python-based interactive analytics project that explores heart disease risk factors using data visualization and statistical analysis. The project provides insights into patient demographics, health metrics, and disease prevalence to support healthcare decision-making.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyze patient demographics and health conditions
 - Identify major heart disease risk factors
@@ -16,7 +16,7 @@ The Heart Health Analysis Dashboard is a Python-based interactive analytics proj
 
 ---
 
-## 📊 Features
+##  Features
 
 - Interactive dashboard
 - KPI Summary Cards
@@ -30,7 +30,7 @@ The Heart Health Analysis Dashboard is a Python-based interactive analytics proj
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Python
 - Pandas
@@ -41,7 +41,7 @@ The Heart Health Analysis Dashboard is a Python-based interactive analytics proj
 
 ---
 
-## 📁 Dataset
+##  Dataset
 
 The dataset contains patient health records, including:
 
@@ -57,7 +57,7 @@ The dataset contains patient health records, including:
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 
 - Over half of the patients in the dataset have heart disease.
 - Male patients show a higher prevalence of heart disease than female patients.
@@ -67,7 +67,7 @@ The dataset contains patient health records, including:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Heart-Health-Analysis/
@@ -81,7 +81,7 @@ Heart-Health-Analysis/
 
 ---
 
-## 🚀 Skills Demonstrated
+##  Skills Demonstrated
 
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
@@ -93,7 +93,7 @@ Heart-Health-Analysis/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Machine Learning model for heart disease prediction
 - Real-time dashboard deployment using Streamlit or Dash
@@ -102,13 +102,13 @@ Heart-Health-Analysis/
 
 ---
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
 (Add your dashboard screenshot here)
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Vipul Raj**
 <img width="1536" height="1024" alt="Heart heath analysis" src="https://github.com/user-attachments/assets/349bc485-1641-40e4-ab3b-9d9e4913f380" />
